@@ -1,0 +1,37 @@
+SITE FISIOHOLÍSTICA + ALL CARE (HTML, CSS e JavaScript)
+
+Para ver no computador: abra uma pasta no terminal e rode "python3 -m http.server 8000" dentro desta pasta, depois acesse http://localhost:8000
+(abrir o index.html com duplo clique mostra o texto, mas os botões de WhatsApp e os caminhos podem falhar em alguns navegadores.)
+
+Para publicar: envie TODO o conteúdo desta pasta para a raiz da hospedagem (Vercel, Netlify, Cloudflare Pages, GitHub Pages ou FTP).
+
+Estrutura
+  index.html                    página inicial em português
+  clinica-fisioholistica/       clínica
+  tratamentos/                  tratamentos
+  atendimento-domiciliar/       atendimento domiciliar
+  sobre-maria/                  Maria
+  all-care/                     All Care
+  all-care/acomodacoes/         acomodações
+  contato/  privacidade/  termos-de-uso/
+  en/  es/                      as mesmas páginas em inglês e espanhol
+  assets/style.css              cores, fontes e layout
+  assets/app.js                 menu, galeria, WhatsApp e formulário
+  assets/config.js              DADOS EDITÁVEIS (veja abaixo)
+  assets/img/                   fotos
+  assets/fonts/                 fontes
+
+O que editar sem mexer em código: assets/config.js
+  WhatsApp, Instagram, e-mail, endereços, dados de Maria (nome, CREFITO, formação...), CNPJ, serviços incluídos, logos e fotos.
+  Campo vazio aparece no site como "A preencher".
+
+Logos e fotos: coloque o arquivo em assets/img/ e escreva o nome em config.js, por exemplo
+  logos: { fisio: "logo-fisio.png", allcare: "logo-allcare.png" }
+  fotos: { quarto: "quarto.jpg", banheiro: "banheiro.jpg" }
+
+Formulário de hospedagem: enquanto "formEndpoint" estiver vazio em config.js, ele não envia os dados sozinho
+(leva o pedido ao WhatsApp da All Care). Para receber por e-mail, use um serviço como o Formspree e cole a URL em formEndpoint.
+
+Textos: cada página é um arquivo index.html comum e pode ser editada em qualquer editor de código.
+Cada texto existe em 3 versões (pasta raiz = português, en/ = inglês, es/ = espanhol).
+Para mudar um texto em todas as páginas de uma vez (menu, rodapé), o projeto completo com o gerador é mais prático.
